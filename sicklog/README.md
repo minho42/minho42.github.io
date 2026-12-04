@@ -25,7 +25,8 @@ a sick log of their own, and those during an illness show up in its sick log.
 
 - **Calendar** — a month at a glance, with each person in their own colour,
   and their avatar at the start of longer illnesses.
-- **People** — each person's sick logs and their full history.
+- **People** — each person's sick logs and their full history, with an avatar
+  that's a photo, an emoji, or their initials, in a pastel or bright colour.
 - **Search** — find any sick log, symptom, temperature, medication, visit, or
   note.
 - **Export** — save everything, one person's data, or a single sick log as a
