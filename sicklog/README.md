@@ -23,7 +23,8 @@ a sick log of their own, and those during an illness show up in its sick log.
 
 ## Looking back
 
-- **Calendar** — a month at a glance, with each person in their own colour.
+- **Calendar** — a month at a glance, with each person in their own colour,
+  and their avatar at the start of longer illnesses.
 - **People** — each person's sick logs and their full history.
 - **Search** — find any sick log, symptom, temperature, medication, visit, or
   note.
