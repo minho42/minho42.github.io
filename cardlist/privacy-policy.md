@@ -5,7 +5,7 @@ The developer has no server and never receives anything from the app.
 
 ## Your cards
 
-The cards you add (store, card number, colour, and any note) are stored on your device.
+The cards you add (name, card number, colour, and any note) are stored on your device.
 If you're signed in to iCloud, they're synced to your other devices through your own private
 iCloud account, managed by Apple. The developer can't see or access them.
 
@@ -21,7 +21,7 @@ recorded or saved, and the camera is off the rest of the time.
 
 Card List doesn't ask for access to your photo library. When you import screenshots, you
 choose them in Apple's photo picker, and the app sees only those images. They're read on
-your device to find barcodes and store names, using Apple's on-device text and barcode
+your device to find barcodes and a name for each card, using Apple's on-device text and barcode
 recognition. The images themselves aren't saved or uploaded.
 
 ## Emailing support
@@ -34,7 +34,6 @@ email yourself, and you can delete those lines first.
 
 - No accounts or sign-in
 - No analytics or tracking
-- No ads
 - No data sold or shared with anyone
 
 ## Deleting your data
@@ -47,7 +46,7 @@ Settings › [your name] › iCloud.
 
 If this policy changes, the new version will be posted on this page.
 
-Last updated: 7 December 2026
+Last updated: 8 December 2026
 
 ## Contact
 
