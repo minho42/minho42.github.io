@@ -32,6 +32,30 @@ a sick log of their own, and those during an illness show up in its sick log.
 - **Export** — save everything, one person's data, or a single sick log as a
   CSV file whenever you like.
 
+## Share as a link
+
+Show a log to a doctor, nurse, carer or school on their own phone or
+computer, without handing over yours or sending a file.
+
+<img src="share-link.png" alt="A shared sick log open in a web browser" width="300">
+
+- **You choose what's included:** the person's name, date of birth,
+  allergies and medical history, and the log's symptoms, temperatures,
+  medications, visits and notes.
+- **You choose how long it works:** 1 hour, 4 hours, 24 hours or 3 days.
+  Stop it early at any time.
+- **They open it anywhere:** scan the QR code, open the link you send, or go
+  to **sicklog.minho42.com** on any computer and type the code, like
+  `K7QXM-4PZ9T`. No app or account needed.
+- **It's a read-only copy:** they can read and print it, but not change
+  anything.
+
+**It's secure.** The log is locked on your iPhone (AES-256 encryption)
+before it leaves, and only its code can unlock it. The code is never sent
+to the server: it's only in the link and on your screen. The server holds
+scrambled data it can't read, and clears it when the link expires or you
+stop sharing. Every link has a new code, and a code is never used twice.
+
 ## iCloud
 
 If you're signed in to iCloud, your data is saved to your own private iCloud
@@ -41,7 +65,9 @@ and comes back if you reinstall the app or move to a new iPhone.
 ## Privacy
 
 Your data stays on your device and in your own iCloud account. There's no
-server, no account to create, no analytics, and no ads. See the
+account to create, no analytics, and no ads. The only time anything goes to
+Sick Log's server is when you share a log as a link, and then it's locked
+first, so the server can't read it. See the
 [privacy policy](privacy-policy.md) for details.
 
 ## Pricing
