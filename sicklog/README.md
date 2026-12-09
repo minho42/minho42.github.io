@@ -34,6 +34,8 @@ a sick log of their own, and those during an illness show up in its sick log.
 
 ## Share as a link
 
+*Coming in Sick Log 0.9.3.*
+
 Show a log to a doctor, nurse, carer or school on their own phone or
 computer, without handing over yours or sending a file.
 
