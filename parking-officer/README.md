@@ -7,7 +7,9 @@ map, from quiet country lanes to the busy big city: every level has a street of 
 the river, the beach, a duck pond, the woods or the fields, with angle parking, crosswalks and
 leafy boulevards, mostly in sunshine and now and then in rain, mist or snow.
 
-Coming soon to the App Store.
+[<img src="../badge-appstore.svg" alt="Download on the App Store" height="50">](https://apps.apple.com/app/parking-officer-ticket-rush/id6842174890)
+
+<img src="qr-code.png" alt="QR code to download Parking Officer on the App Store" width="150" />
 
 <img src="ss.png" alt="Parking Officer gameplay" width="640">
 
