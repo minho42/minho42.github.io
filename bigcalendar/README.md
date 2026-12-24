@@ -31,6 +31,8 @@ a glance.
   ones you care about appear first each day.
 - **Australian holidays by state** — if you subscribe to the Australian Holidays
   calendar, show only the states you care about.
+- **Light and dark mode** — in dark mode, darker calendar colors are lightened
+  just enough to keep event titles easy to read.
 
 ## How many lines a title gets
 
