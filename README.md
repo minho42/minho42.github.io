@@ -1,6 +1,4 @@
 - [parking-officer](parking-officer/)
-- [camtionary](camtionary/)
-- [kindlywords](kindlywords/)
 - [sicklog](sicklog/)
 - [gymlog](gymlog/)
 - [bigcalendar](bigcalendar/)
