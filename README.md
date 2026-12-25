@@ -2,6 +2,5 @@
 - [camtionary](camtionary/)
 - [kindlywords](kindlywords/)
 - [sicklog](sicklog/)
-- [menucalendar](menucalendar/)
 - [gymlog](gymlog/)
 - [bigcalendar](bigcalendar/)
