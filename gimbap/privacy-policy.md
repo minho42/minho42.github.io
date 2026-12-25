@@ -1,12 +1,11 @@
 # Privacy Policy
 
-Gimbap is designed to respect your privacy.
+Gimbap has been discontinued. This policy covers copies of the app that are still installed.
 
 ## What we collect
 
-Only what's needed for a licence, described under [Licence](#licence). Apart from that, Gimbap
-does **not** collect, store, transmit or share any personal information, and it has no analytics
-or tracking of any kind.
+Nothing. Gimbap has no analytics or tracking of any kind, and its licence server has been shut down
+and its database deleted.
 
 ## What stays on your Mac
 
@@ -21,29 +20,10 @@ This is used only to show your dock and its menus. It is **never** sent to us or
 The date you first opened Gimbap, which starts its 7-day free trial, is kept in your Keychain on
 your Mac. It is never sent anywhere.
 
-## Licence
-
-When you activate a licence, Gimbap sends your licence key and your Mac's name to our licence
-server, which runs on [Cloudflare](https://www.cloudflare.com) and stores them. The name is there
-so a licence can be told apart on each Mac it's active on, and so a Mac that's set up again keeps
-its place. About once a month Gimbap checks the licence is still valid, sending the key and its
-activation ID. Nothing else is sent. Like any website, Cloudflare may log the request's IP address
-under [its privacy policy](https://www.cloudflare.com/privacypolicy/).
-
-Deactivating a Mac in Dock Settings ▸ Licence deletes its name from the server.
-
-## Purchases
-
-Purchases are handled by Stripe and its Link service, which sell Gimbap on our behalf, under
-[Stripe's privacy policy](https://stripe.com/privacy). We never see your card details. We can see
-a record of your order in Stripe, including your email address, which we use only to help with
-your purchase. The licence server stores your licence key with a reference to that order, so a
-lost key can be found and a refund can end it.
-
 ## Updates
 
 Once a day, Gimbap downloads a small list of available versions from this website (hosted on
-GitHub Pages) to see if there's an update. No information about you or your Mac is included in
+GitHub Pages) to see if there's an update, though no more are planned. No information about you or your Mac is included in
 that request. Like any website, GitHub may log the request's IP address under
 [its privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 You can turn update checks off in Dock Settings ▸ Updates.
